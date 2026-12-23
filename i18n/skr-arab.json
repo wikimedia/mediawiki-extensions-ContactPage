@@ -1,12 +1,29 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"contactpage": "رابطے کیتے ورقہ",
+	"contactpage-desc": "[[Special:Contact|آوݨ آلیاں کیتے رابطہ فارم]]",
 	"contactpage-title": "رابطہ",
+	"contactpage-pagetext": "اساں نال رابطہ کرݨ کیتے تلے ݙتا ڳیا فارم استعمال کرو۔",
 	"contactpage-legend": "ای میل بھیڄو",
+	"contactpage-defsubject": "رابطہ پیغام",
+	"contactpage-subject-and-sender": "$1 ($2 توں)",
+	"contactpage-subject-and-sender-withip": "$1 ($2 توں $3 تے)",
 	"contactpage-fromname": "تہاݙا ناں:",
-	"contactpage-fromaddress": "تہاݙا ای میل پتہ:"
+	"contactpage-fromaddress": "تہاݙا ای میل پتہ:",
+	"contactpage-formfootnotes": "(جے تسیں جواب چاہندے ہو تاں لوڑ ہے)",
+	"contactpage-includeip": "ایں پیغام وچ میݙا IP پتہ شامل کرو۔",
+	"contactpage-usermailererror": "میل آبجیکٹ غلطی واپس کیتی: $1",
+	"contactpage-captcha-error": "CAPTCHA غلطی",
+	"contactpage-config-error-title": "رابطہ فارم غلطی",
+	"contactpage-config-error": "ایں صفحے کیتے رابطہ فارم یا تاں ترتیب نئیں ݙتا ڳیا یا غلط ترتیب ݙتا ڳیا ہے۔",
+	"contactpage-mustbeloggedin": "رابطہ فارم جمع کراوݨ کیتے مہربانی کر تے لاگ ان کرو۔",
+	"contactpage-mustbeloggedin-for-temp-user": "رابطہ فارم جمع کراوݨ کیتے مہربانی کر تے کھاتہ بݨاؤ۔",
+	"contactpage-musthaveemail-error-title": "تصدیق تھیا ای میل پتہ کائنی",
+	"contactpage-musthaveemail-error": "رابطہ فارم جمع کراوݨ کیتے مہربانی کر تے اپݨیاں [[Special:Preferences|ترجیحاں]] وچ تصدیق تھیا ای میل پتہ مقرر کرو۔",
+	"contactpage-sender-address": "بھیجݨ آلے دا ای میل پتہ: $1"
 }
