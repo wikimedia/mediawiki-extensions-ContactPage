@@ -578,7 +578,7 @@ class SpecialContact extends UnlistedSpecialPage {
 				}
 			} elseif ( $class === HTMLCheckField::class
 				// Checking old alias for compatibility with unchanged extensions
-				|| $class === \HTMLCheckField::class
+				|| $class === 'HTMLCheckField'
 			) {
 				$value = $this->getYesOrNoMsg( $formData[$name] xor
 					( isset( $field['invert'] ) && $field['invert'] ) );
